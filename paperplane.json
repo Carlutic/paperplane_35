@@ -1,0 +1,16 @@
+[
+ {
+  "id": 190361,
+  "name": "提弗洛斯",
+  "displayName": "提弗洛斯",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char01",
+  "image": "Covers/char01.png",
+  "pmx": "提弗洛斯 R18.pmx",
+  "base": "https://carlutic.github.io/paperplane_35/"
+ }
+]

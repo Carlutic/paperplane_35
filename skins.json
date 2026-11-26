@@ -1,0 +1,30 @@
+[
+ {
+  "id": 191478,
+  "name": "怨仇",
+  "displayName": "怨仇 V1.1 Maid ver1 NANODA SP - Implacable NANODASPver1.1",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "Implacable NANODASPver1.1.pmx",
+  "base": "https://carlutic.github.io/paperplane_35/"
+ },
+ {
+  "id": 191479,
+  "name": "怨仇",
+  "displayName": "怨仇 V1.1 Maid ver1 NANODA SP - lmplacable Maid NANODASPv1",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "lmplacable Maid NANODASPv1.pmx",
+  "base": "https://carlutic.github.io/paperplane_35/"
+ }
+]
